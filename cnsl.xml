@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sfServers>
 <!--  PRODUCTION  -->
-<server name="local">https://1999-134-231-113-175.ngrok-free.app</server>
+<server name="local">1999-134-231-113-175.ngrok-free.app</server>
 </sfServers>
